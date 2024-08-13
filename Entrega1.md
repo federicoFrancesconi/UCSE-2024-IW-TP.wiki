@@ -1,5 +1,11 @@
 # Justificación del Proyecto
-(Indicar de qué se trata, explicar el funcionamiento en general, qué se espera, cuál es la motivación)
+**Features**
+* El usuario puede cargar descuentos
+* El usuario puede guardar descuentos publicados por otros
+* El usuario puede suscribirse a los descuentos de una categoría específica, y cuando se verifiquen (no solo suban), descuentos de la misma, será notificado
+* El usuario puede validar descuentos publicados por otros usuarios. Luego de cierto numero de validaciones, un descuento se vuelve verificado, y ante un cierto umbral negativo, es eliminado
+* No hace falta que el usuario esté loggeado a la página para ver descuentos. Únicamente si requiere agregar o validar descuentos.
+
 
 # Análisis competitivo
 ## Alternativas OffLine
