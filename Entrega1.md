@@ -88,4 +88,33 @@
  **Juan Vega:** tiene 55 años y es contador. No suele utilizar la tecnología para realizar sus compras pero su sobrino le comentó sobre nuestro sitio y le gustó la idea de aprovechar descuentos en la compra de una caña para ir el fin de semana con la familia.
 
 # Escenarios de uso
-(Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio)
+**Escenario 1:**
+
+Acción: Encontrar un descuento específico
+
+Usuario: Comprador casual.
+
+Pasos:
+* Utiliza la barra de búsqueda ingresando "Samsung".
+* Guarda el descuento más interesante.
+
+**Escenario 2:**
+
+Acción: Compartir un nuevo descuento
+
+Usuario: Fanático de las ofertas.
+
+Pasos:
+Hace clic en "Publicar un descuento".
+* Completa los detalles (tienda, producto, código, fecha de vencimiento, etc).
+* Sube una imagen del producto o del anuncio original.
+
+**Escenario 3:**
+
+Acción: Unirse a un grupo de gamers para encontrar descuentos en juegos
+
+Usuario: Gamer ahorrador.
+
+Pasos:
+* El usuario se une al grupo "Gamers Ahorradores" y participa en las discusiones sobre las últimas ofertas.
+* Descubre un descuento en un juego que estaba esperando y lo compra a través de la información proporcionada por otro miembro del grupo.
