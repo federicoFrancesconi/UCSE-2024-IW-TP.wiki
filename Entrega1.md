@@ -80,8 +80,11 @@
  * **Usuario administrador:** administra las features del sitio y puede detectar fallos o mejoras en el sitio.
 
 ## Perfiles de usuarios
+
  **Carlos Larra:** tiene 25 años y es un joven programador. Es un frecuente comprador online y siempre está buscando buenas ofertas y promociones. Gracias a su profesión tiene un gran manejo de la tecnología. Carlos siempre está atento a las maneras en las que puede ahorrar. Navegando por internet, en busca de un teclado mecánico, encontró nuestro sitio donde accedió a un descuento para su teclado favorito. Donde decidió también registrarse para estar al tanto de futuros descuentos.
+
  **Lucia Fernandez:** tiene 28 años, es médica clínica. No se lleva bien con la tecnología pero utiliza sitios web para algunas compras esporádicas. Una colega le recomendó el sitio ya que le había comentado que todo le parecía caro.
+
  **Juan Vega:** tiene 55 años y es contador. No suele utilizar la tecnología para realizar sus compras pero su sobrino le comentó sobre nuestro sitio y le gustó la idea de aprovechar descuentos en la compra de una caña para ir el fin de semana con la familia.
 
 # Escenarios de uso
