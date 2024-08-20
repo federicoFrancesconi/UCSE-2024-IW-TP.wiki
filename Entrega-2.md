@@ -1,4 +1,4 @@
-# Flujo Estados
+# Flujo de Estados
 
 ![Flujos usuario](https://github.com/user-attachments/assets/fd7ebaa9-1e8d-4b9d-a2c1-ad830161f727)
 
