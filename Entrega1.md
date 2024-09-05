@@ -1,9 +1,13 @@
 # Justificación del Proyecto
-**Features**
-* El usuario puede cargar descuentos
-* El usuario puede guardar descuentos publicados por otros
-* El usuario puede suscribirse a los descuentos de una categoría específica, y cuando se verifiquen (no solo suban), descuentos de la misma, será notificado
-* El usuario puede validar descuentos publicados por otros usuarios. Luego de cierto numero de validaciones, un descuento se vuelve verificado, y ante un cierto umbral negativo, es eliminado
+DescuentAr es un sitio web donde la comunidad puede cargar descuentos. A diferencia de otros proyectos existentes, no está centralizado, sino que cada usuario puede contribuir, y el contenido proviene exclusivamente de estos. Esto hace que la comunidad se sienta parte del proyecto, y no es necesario tener empleados para mantener el sitio actualizado.
+
+El mismo reconocimiento que puede recibir un usuario por parte de sus pares al cargar un descuento útil es el incentivo para el mantenimiento de la web. En un futuro, de tener un caudal de contribuciones lo suficientemente grande, podría llegar a superar a competidores que actualmente contratan decenas de personas para este mismo propósito.
+
+### Funciones y características principales ###
+* El usuario puede cargar descuentos (lógicamente).
+* El usuario puede guardar descuentos publicados por otros.
+* El usuario puede suscribirse a los descuentos de una categoría específica, y cuando se verifiquen (no solo suban), descuentos de la misma, será notificado.
+* El usuario puede validar descuentos publicados por otros usuarios. Luego de cierto numero de validaciones, un descuento se vuelve verificado, y ante un cierto umbral negativo, es eliminado.
 * No hace falta que el usuario esté loggeado a la página para ver descuentos. Únicamente si requiere agregar o validar descuentos.
 
 
