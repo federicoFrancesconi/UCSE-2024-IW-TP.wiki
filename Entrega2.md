@@ -4,4 +4,4 @@
 
 # Flujo de Páginas
 
-![Flujo de paginas correccion](https://github.com/user-attachments/assets/a6eed279-801e-4dc7-af8b-9dd2007ae88a)
+![Flujo de paginas (1)](https://github.com/user-attachments/assets/297c67ae-707d-41d5-b67f-1df2eb23ad6a)
