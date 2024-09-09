@@ -85,34 +85,35 @@ El mismo reconocimiento que puede recibir un usuario por parte de sus pares al c
 
 # Identificación de usuarios
 ## Clases de usuarios
- * **Usuario Cliente:** accede a nuestro sitio para obtener un descuento en su compra online. No es necesario que ingrese a su cuenta 
+ * **Usuario Cliente:** accede a nuestro sitio para obtener un descuento en su compra online. No es necesario que ingrese a su cuenta. Accede a descuentos y puede cargar descuentos. 
  * **Usuario moderador:** Accede a descuentos, puede cargar descuentos  y aprueba o rechaza descuentos cargados por otros. Debe estar logueado para la carga y moderación.
  * **Usuario administrador:** administra las features del sitio y puede detectar fallos o mejoras en el sitio.
 
 ## Perfiles de usuarios
 
- **Carlos Larra:** tiene 25 años y es un joven programador. Es un frecuente comprador online y siempre está buscando buenas ofertas y promociones. Gracias a su profesión tiene un gran manejo de la tecnología. Carlos siempre está atento a las maneras en las que puede ahorrar. Navegando por internet, en busca de un teclado mecánico, encontró nuestro sitio donde accedió a un descuento para su teclado favorito. Donde decidió también registrarse para estar al tanto de futuros descuentos.
+ **Carlos Larra:** tiene 25 años y es un joven programador. Utiliza mas fecuentemente una PC para acceder a la web pero tambien suele ingresar desde su celular. Es un frecuente comprador online y siempre está buscando buenas ofertas y promociones. Gracias a su profesión tiene un gran manejo de la tecnología. Carlos siempre está atento a las maneras en las que puede ahorrar. Navegando por internet, en busca de un teclado mecánico, encontró nuestro sitio donde accedió a un descuento para su teclado favorito. Donde decidió también registrarse para estar al tanto de futuros descuentos.
 
- **Lucia Fernandez:** tiene 28 años, es médica clínica. No se lleva bien con la tecnología pero utiliza sitios web para algunas compras esporádicas. Una colega le recomendó el sitio ya que le había comentado que todo le parecía caro.
+ **Lucia Fernandez:** tiene 28 años, es médica clínica. No se lleva bien con la tecnología pero utiliza sitios web para algunas compras esporádicas. Una colega le recomendó el sitio ya que le había comentado que todo le parecía caro. Por comodidad accede a la web desde su celular.
 
- **Juan Vega:** tiene 55 años y es contador. No suele utilizar la tecnología para realizar sus compras pero su sobrino le comentó sobre nuestro sitio y le gustó la idea de aprovechar descuentos en la compra de una caña para ir el fin de semana con la familia.
+ **Juan Vega:** tiene 55 años y es contador. No suele utilizar la tecnología para realizar sus compras pero su sobrino le comentó sobre nuestro sitio y le gustó la idea de aprovechar descuentos en la compra de una caña para ir el fin de semana con la familia. Su sobrino le enseña a acceder a nuestra pagina desde su celular.
 
 # Escenarios de uso
 **Escenario 1:**
 
 Acción: Encontrar un descuento específico
 
-Usuario: Comprador casual.
+Usuario: Usuario cliente.
 
 Pasos:
 * Utiliza la barra de búsqueda ingresando "Samsung".
-* Guarda el descuento más interesante.
+* Si algun descuento le gusta o interesa al usuario puede seleccionar en el descuento la opcion guardar.
+* Guarda el descuento y ahora puede en su perfil ver los descuentos guardados.
 
 **Escenario 2:**
 
 Acción: Compartir un nuevo descuento
 
-Usuario: Fanático de las ofertas.
+Usuario: Usuario cliente (Registrado).
 
 Pasos:
 Hace clic en "Publicar un descuento".
@@ -123,8 +124,9 @@ Hace clic en "Publicar un descuento".
 
 Acción: Unirse a un grupo de gamers para encontrar descuentos en juegos
 
-Usuario: Gamer ahorrador.
+Usuario: Usuario cliente (Registrado).
 
 Pasos:
-* El usuario se une al grupo "Gamers Ahorradores" y participa en las discusiones sobre las últimas ofertas.
+* El usuario busca en el apartado de grupos "Gamers Ahorradores".
+* El usuario se une al grupo seleccionando el boton "Unirse" y puede acceder y participar en las discusiones sobre las últimas ofertas.
 * Descubre un descuento en un juego que estaba esperando y lo compra a través de la información proporcionada por otro miembro del grupo.
