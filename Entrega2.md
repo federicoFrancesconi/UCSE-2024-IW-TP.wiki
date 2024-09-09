@@ -1,6 +1,6 @@
 # Flujo de Estados
 
-![Flujos correcion](https://github.com/user-attachments/assets/e425608c-e9e1-436d-8a57-8322c71887e8)
+![Flujos](https://github.com/user-attachments/assets/c2d707d6-8676-42ad-a240-7d3456c54032)
 
 # Flujo de Páginas
 
